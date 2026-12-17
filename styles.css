@@ -1,0 +1,1039 @@
+.my-ui {
+    --my-spring: cubic-bezier(0.2, 0, 0, 1);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    color: var(--md-onSurface, var(--text-default));
+    font-family: var(--font-primary);
+    user-select: none;
+}
+
+/* Hero Preview Card */
+.my-hero {
+    position: relative;
+    overflow: hidden;
+    border-radius: 26px;
+    padding: 16px;
+    background:
+        radial-gradient(circle at 12% 15%, color-mix(in srgb, var(--md-primaryContainer) 65%, transparent), transparent 55%),
+        radial-gradient(circle at 92% 85%, color-mix(in srgb, var(--md-tertiaryContainer) 65%, transparent), transparent 55%),
+        color-mix(in srgb, var(--md-surfaceContainer) 92%, transparent);
+    border: 1px solid color-mix(in srgb, var(--md-outlineVariant) 60%, transparent);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.my-hero-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.my-hero-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.my-logo-btn {
+    position: relative;
+    width: 54px;
+    height: 54px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    transition: transform 0.25s var(--my-spring), filter 0.2s ease;
+}
+
+.my-logo-btn:hover {
+    transform: scale(1.08) rotate(8deg);
+    filter: drop-shadow(0 4px 14px color-mix(in srgb, var(--md-primary) 55%, transparent));
+}
+
+.my-logo-btn:active {
+    transform: scale(0.94) rotate(-6deg);
+}
+
+.my-logo-img {
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
+    display: block;
+    pointer-events: none;
+}
+
+.my-hero-title {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.my-hero-title h4 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--md-onSurface);
+    letter-spacing: -0.01em;
+}
+
+.my-hero-title span {
+    font-size: 12px;
+    color: var(--md-onSurfaceVariant);
+}
+
+.my-hero-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+/* Mini Discord Material You live preview */
+.my-mini-preview {
+    display: grid;
+    grid-template-columns: 112px 1fr;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 20px;
+    background: color-mix(in srgb, var(--md-surfaceContainerLowest) 78%, transparent);
+    border: 1px solid color-mix(in srgb, var(--md-outlineVariant) 45%, transparent);
+}
+
+.my-mini-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 6px;
+    border-radius: 14px;
+    background: color-mix(in srgb, var(--md-surfaceContainerLow) 85%, transparent);
+}
+
+.my-mini-nav {
+    height: 20px;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    padding: 0 8px;
+    font-size: 10px;
+    font-weight: 600;
+    color: var(--md-onSurfaceVariant);
+}
+
+.my-mini-nav.active {
+    background: var(--md-secondaryContainer);
+    color: var(--md-onSecondaryContainer);
+}
+
+.my-mini-chat {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 4px 6px;
+}
+
+.my-mini-msg {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.my-mini-avatar {
+    width: 24px;
+    height: 24px;
+    border-radius: 9999px;
+    background: var(--md-primaryContainer);
+    color: var(--md-onPrimaryContainer);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.my-mini-lines {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+}
+
+.my-mini-line {
+    height: 7px;
+    border-radius: 9999px;
+    background: color-mix(in srgb, var(--md-onSurface) 22%, transparent);
+}
+
+.my-mini-line.accent {
+    width: 42%;
+    background: var(--md-primary);
+}
+
+.my-mini-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    padding: 5px 8px;
+    border-radius: 9999px;
+    background: var(--md-surfaceContainerHigh);
+}
+
+.my-mini-chips {
+    display: flex;
+    gap: 6px;
+}
+
+.my-mini-pill {
+    padding: 3px 10px;
+    border-radius: 9999px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.my-mini-pill.primary {
+    background: var(--md-primary);
+    color: var(--md-onPrimary);
+}
+
+.my-mini-pill.tonal {
+    background: var(--md-tertiaryContainer);
+    color: var(--md-onTertiaryContainer);
+}
+
+.my-palette-strip {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 6px;
+}
+
+.my-palette-chip {
+    height: 24px;
+    border-radius: 9999px;
+    border: 1px solid color-mix(in srgb, var(--md-outlineVariant) 60%, transparent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    transition: transform 0.16s var(--my-spring);
+}
+
+.my-palette-chip:hover {
+    transform: translateY(-2px);
+}
+
+/* Android M3 Expressive Navigation Tabs */
+.my-tabs {
+    display: flex;
+    gap: 6px;
+    padding: 5px;
+    border-radius: 9999px;
+    background: color-mix(in srgb, var(--md-surfaceContainerLow) 88%, transparent);
+    border: 1px solid color-mix(in srgb, var(--md-outlineVariant) 45%, transparent);
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.my-tabs::-webkit-scrollbar {
+    display: none;
+}
+
+.my-tab {
+    flex: 1 0 auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 9999px;
+    background: transparent;
+    color: var(--md-onSurfaceVariant);
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s var(--my-spring), color 0.2s var(--my-spring), transform 0.14s var(--my-spring), border-radius 0.18s var(--my-spring);
+}
+
+.my-tab:hover {
+    background: color-mix(in srgb, var(--md-onSurface) 8%, transparent);
+    color: var(--md-onSurface);
+}
+
+.my-tab:active {
+    transform: scale(0.96);
+    border-radius: 12px;
+}
+
+.my-tab.active {
+    background: var(--md-primaryContainer);
+    color: var(--md-onPrimaryContainer);
+    box-shadow: 0 2px 8px color-mix(in srgb, var(--md-primary) 22%, transparent);
+}
+
+/* Android Grouped Settings List */
+.my-section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.my-section-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--md-primary);
+    padding: 0 8px;
+    letter-spacing: 0.02em;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.my-group {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.my-tile {
+    background: color-mix(in srgb, var(--md-surfaceContainer) 92%, transparent);
+    border: 1px solid color-mix(in srgb, var(--md-outlineVariant) 40%, transparent);
+    padding: 13px 16px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: background-color 0.16s ease, border-radius 0.2s var(--my-spring);
+}
+
+.my-tile:first-child {
+    border-top-left-radius: 22px;
+    border-top-right-radius: 22px;
+}
+
+.my-tile:last-child {
+    border-bottom-left-radius: 22px;
+    border-bottom-right-radius: 22px;
+}
+
+.my-tile:only-child {
+    border-radius: 22px;
+}
+
+.my-tile-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.my-tile-clickable {
+    cursor: pointer;
+}
+
+.my-tile-clickable:hover {
+    background: color-mix(in srgb, var(--md-surfaceContainerHigh) 94%, transparent);
+}
+
+.my-tile-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+    flex: 1;
+}
+
+.my-tile-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 14px;
+    background: var(--md-secondaryContainer);
+    color: var(--md-onSecondaryContainer);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.my-tile-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+.my-tile-title {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--md-onSurface);
+}
+
+.my-tile-desc {
+    font-size: 11.5px;
+    color: var(--md-onSurfaceVariant);
+    line-height: 1.35;
+}
+
+/* Android M3 Expressive Buttons */
+.my-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 16px;
+    min-height: 36px;
+    border-radius: 9999px;
+    border: 1px solid transparent;
+    font-size: 12.5px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: border-radius 0.2s var(--my-spring), transform 0.14s var(--my-spring), background-color 0.15s ease, filter 0.15s ease, box-shadow 0.18s ease;
+}
+
+.my-btn.sm {
+    min-height: 30px;
+    padding: 5px 12px;
+    font-size: 11.5px;
+}
+
+.my-btn:hover {
+    filter: brightness(1.07);
+}
+
+.my-btn:active {
+    border-radius: 10px;
+    transform: scale(0.96);
+}
+
+.my-btn.filled {
+    background: var(--md-primary);
+    color: var(--md-onPrimary);
+}
+
+.my-btn.tonal {
+    background: var(--md-secondaryContainer);
+    color: var(--md-onSecondaryContainer);
+}
+
+.my-btn.outlined {
+    background: transparent;
+    border-color: var(--md-outline);
+    color: var(--md-primary);
+}
+
+.my-btn.elevated {
+    background: var(--md-surfaceContainerHigh);
+    color: var(--md-primary);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.24);
+}
+
+.my-btn.danger {
+    background: var(--md-errorContainer);
+    color: var(--md-onErrorContainer);
+}
+
+/* Android M3 Switch */
+.my-switch {
+    position: relative;
+    width: 52px;
+    height: 32px;
+    border-radius: 9999px;
+    border: 2px solid var(--md-outline);
+    background: var(--md-surfaceContainerHighest);
+    cursor: pointer;
+    flex-shrink: 0;
+    padding: 0;
+    transition: background-color 0.22s var(--my-spring), border-color 0.22s var(--my-spring);
+}
+
+.my-switch.checked {
+    background: var(--md-primary);
+    border-color: var(--md-primary);
+}
+
+.my-switch-thumb {
+    position: absolute;
+    top: 50%;
+    left: 6px;
+    width: 16px;
+    height: 16px;
+    border-radius: 9999px;
+    background: var(--md-outline);
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--md-surfaceContainerHighest);
+    transition: left 0.22s var(--my-spring), width 0.22s var(--my-spring), height 0.22s var(--my-spring), background-color 0.22s var(--my-spring);
+}
+
+.my-switch.checked .my-switch-thumb {
+    left: 22px;
+    width: 24px;
+    height: 24px;
+    background: var(--md-onPrimary);
+    color: var(--md-primary);
+}
+
+.my-switch:active .my-switch-thumb {
+    width: 26px;
+    height: 26px;
+}
+
+/* Android M3 Expressive Straight & Wavy Sliders */
+.my-slider-wrap {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.my-slider-track-box {
+    position: relative;
+    flex: 1;
+    height: 30px;
+    display: flex;
+    align-items: center;
+}
+
+.my-slider-track {
+    position: relative;
+    width: 100%;
+    height: 14px;
+    border-radius: 9999px;
+    background: var(--md-surfaceContainerHighest);
+    overflow: hidden;
+}
+
+.my-slider-track.wavy-bg {
+    background: transparent;
+}
+
+.my-slider-inactive-line {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    height: 8px;
+    border-radius: 9999px;
+    transform: translateY(-50%);
+    background: var(--md-surfaceContainerHighest);
+}
+
+.my-slider-wave-clip {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+@keyframes my-wave-slide {
+    from {
+        transform: translateX(0px);
+    }
+    to {
+        transform: translateX(-28px);
+    }
+}
+
+.my-slider-wave-svg {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    height: 22px;
+    transform: translateY(-50%);
+    color: var(--md-primary);
+}
+
+.my-slider-wave-svg.animate {
+    animation: my-wave-slide 1.5s linear infinite;
+    transform: none;
+    top: 4px;
+}
+
+.my-slider-fill {
+    height: 100%;
+    border-radius: 9999px;
+    background: var(--md-primary);
+    transition: width 0.06s linear;
+}
+
+.my-slider-stop {
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    width: 4px;
+    height: 4px;
+    border-radius: 9999px;
+    transform: translateY(-50%);
+    background: var(--md-primary);
+    opacity: 0.7;
+    z-index: 2;
+}
+
+.my-slider-thumb {
+    position: absolute;
+    top: 50%;
+    width: 6px;
+    height: 26px;
+    border-radius: 9999px;
+    background: var(--md-primary);
+    border: 2px solid var(--md-surface);
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+    transition: height 0.14s var(--my-spring), width 0.14s var(--my-spring);
+    z-index: 3;
+}
+
+.my-slider-track-box:hover .my-slider-thumb {
+    height: 30px;
+}
+
+.my-slider-input {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+    margin: 0;
+    z-index: 4;
+}
+
+.my-value-pill {
+    min-width: 54px;
+    padding: 4px 10px;
+    border-radius: 9999px;
+    background: var(--md-secondaryContainer);
+    color: var(--md-onSecondaryContainer);
+    font-size: 11.5px;
+    font-weight: 700;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+/* Segmented Button Group */
+.my-segmented {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.my-seg-btn {
+    flex: 1 1 auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 7px 12px;
+    border-radius: 12px;
+    border: 1px solid color-mix(in srgb, var(--md-outlineVariant) 70%, transparent);
+    background: color-mix(in srgb, var(--md-surfaceContainerLow) 80%, transparent);
+    color: var(--md-onSurfaceVariant);
+    font-size: 12px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background-color 0.18s var(--my-spring), color 0.18s var(--my-spring), border-radius 0.18s var(--my-spring), transform 0.12s var(--my-spring);
+}
+
+.my-seg-btn:first-child {
+    border-top-left-radius: 9999px;
+    border-bottom-left-radius: 9999px;
+}
+
+.my-seg-btn:last-child {
+    border-top-right-radius: 9999px;
+    border-bottom-right-radius: 9999px;
+}
+
+.my-seg-btn:hover {
+    background: var(--md-surfaceContainerHigh);
+    color: var(--md-onSurface);
+}
+
+.my-seg-btn:active {
+    transform: scale(0.96);
+}
+
+.my-seg-btn.active {
+    background: var(--md-secondaryContainer);
+    border-color: var(--md-primary);
+    color: var(--md-onSecondaryContainer);
+    border-radius: 9999px;
+}
+
+/* Color Mixing Bar & Swatches */
+.my-mix-bar {
+    height: 14px;
+    width: 100%;
+    border-radius: 9999px;
+    border: 1px solid color-mix(in srgb, var(--md-outlineVariant) 60%, transparent);
+}
+
+.my-filter-chips {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.my-chip {
+    padding: 5px 12px;
+    border-radius: 9999px;
+    border: 1px solid color-mix(in srgb, var(--md-outlineVariant) 75%, transparent);
+    background: transparent;
+    color: var(--md-onSurfaceVariant);
+    font-size: 11.5px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: all 0.16s var(--my-spring);
+}
+
+.my-chip.active {
+    background: var(--md-primaryContainer);
+    border-color: transparent;
+    color: var(--md-onPrimaryContainer);
+}
+
+.my-swatch-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(42px, 1fr));
+    gap: 8px;
+}
+
+.my-swatch {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: 9999px;
+    border: 2px solid color-mix(in srgb, var(--md-outlineVariant) 60%, transparent);
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.18s var(--my-spring), border-radius 0.18s var(--my-spring), box-shadow 0.18s ease;
+}
+
+.my-swatch:hover {
+    transform: scale(1.08);
+}
+
+.my-swatch:active {
+    transform: scale(0.93);
+    border-radius: 14px;
+}
+
+.my-swatch.active {
+    border-color: var(--md-onSurface);
+    box-shadow: 0 0 0 3px var(--md-primaryContainer);
+    border-radius: 16px;
+}
+
+.my-swatch-check {
+    width: 20px;
+    height: 20px;
+    border-radius: 9999px;
+    background: rgba(0, 0, 0, 0.55);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Custom Color & Input */
+.my-color-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.my-color-picker {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 2px solid var(--md-outlineVariant);
+    border-radius: 9999px;
+    overflow: hidden;
+    cursor: pointer;
+    background: transparent;
+}
+
+.my-color-picker::-webkit-color-swatch-wrapper {
+    padding: 0;
+}
+
+.my-color-picker::-webkit-color-swatch {
+    border: none;
+    border-radius: 9999px;
+}
+
+.my-input {
+    flex: 1;
+    min-width: 110px;
+    height: 38px;
+    padding: 0 14px;
+    border-radius: 14px;
+    border: 1px solid var(--md-outlineVariant);
+    background: var(--md-surfaceContainerLowest);
+    color: var(--md-onSurface);
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+}
+
+.my-input:focus {
+    border-color: var(--md-primary);
+    box-shadow: 0 0 0 2px color-mix(in srgb, var(--md-primary) 26%, transparent);
+}
+
+.my-textarea {
+    width: 100%;
+    min-height: 92px;
+    padding: 10px 12px;
+    border-radius: 16px;
+    border: 1px solid var(--md-outlineVariant);
+    background: var(--md-surfaceContainerLowest);
+    color: var(--md-onSurface);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 12px;
+    resize: vertical;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.my-textarea:focus {
+    border-color: var(--md-primary);
+}
+
+/* Style cards grid */
+.my-style-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 8px;
+}
+
+.my-style-card {
+    text-align: left;
+    padding: 11px 12px;
+    border-radius: 16px;
+    border: 1px solid color-mix(in srgb, var(--md-outlineVariant) 55%, transparent);
+    background: color-mix(in srgb, var(--md-surfaceContainerLow) 85%, transparent);
+    color: var(--md-onSurface);
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    font-family: inherit;
+    transition: all 0.16s var(--my-spring);
+}
+
+.my-style-card:hover {
+    background: var(--md-surfaceContainerHigh);
+}
+
+.my-style-card.active {
+    background: var(--md-primaryContainer);
+    border-color: var(--md-primary);
+    color: var(--md-onPrimaryContainer);
+}
+
+.my-style-card strong {
+    font-size: 12.5px;
+}
+
+.my-style-card span {
+    font-size: 11px;
+    opacity: 0.82;
+}
+
+/* Presets grid */
+.my-preset-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+    gap: 10px;
+}
+
+.my-preset-card {
+    padding: 13px;
+    border-radius: 20px;
+    border: 1px solid color-mix(in srgb, var(--md-outlineVariant) 55%, transparent);
+    background: color-mix(in srgb, var(--md-surfaceContainer) 92%, transparent);
+    color: var(--md-onSurface);
+    cursor: pointer;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-family: inherit;
+    transition: transform 0.16s var(--my-spring), background-color 0.16s ease, border-color 0.16s ease;
+}
+
+.my-preset-card:hover {
+    transform: translateY(-2px);
+    background: var(--md-surfaceContainerHigh);
+    border-color: var(--md-primary);
+}
+
+.my-preset-card:active {
+    transform: scale(0.97);
+}
+
+.my-preset-dots {
+    display: flex;
+    gap: 6px;
+}
+
+.my-preset-dot {
+    width: 18px;
+    height: 18px;
+    border-radius: 9999px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.my-preset-name {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.my-preset-sub {
+    font-size: 11px;
+    color: var(--md-onSurfaceVariant);
+}
+
+.my-file-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.my-status-pill {
+    padding: 4px 10px;
+    border-radius: 9999px;
+    background: var(--md-tertiaryContainer);
+    color: var(--md-onTertiaryContainer);
+    font-size: 11.5px;
+    font-weight: 600;
+}
+
+/* Contributors footer */
+.my-contrib-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 8px;
+}
+
+.my-contrib-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 14px;
+    border-radius: 20px;
+    background: color-mix(in srgb, var(--md-surfaceContainer) 92%, transparent);
+    border: 1px solid color-mix(in srgb, var(--md-outlineVariant) 45%, transparent);
+}
+
+.my-contrib-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.my-contrib-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 14px;
+    background: var(--md-primaryContainer);
+    color: var(--md-onPrimaryContainer);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+.my-contrib-name {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--md-onSurface);
+}
+
+.my-contrib-role {
+    font-size: 11.5px;
+    color: var(--md-onSurfaceVariant);
+}
+
+/* Android 17 Space Game Modal */
+.my-game-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.my-game-logo {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+
+.my-game-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--md-onSurface);
+}
+
+.my-game-sub {
+    font-size: 11.5px;
+    color: var(--md-onSurfaceVariant);
+}
+
+.my-game-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.my-game-hud-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.my-game-canvas {
+    width: 100%;
+    height: auto;
+    border-radius: 22px;
+    border: 1px solid color-mix(in srgb, var(--md-outlineVariant) 60%, transparent);
+    background: #06050b;
+    cursor: crosshair;
+    touch-action: none;
+    display: block;
+}
+
+.my-game-telemetry {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--md-onSurfaceVariant);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
