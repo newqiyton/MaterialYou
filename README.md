@@ -19,9 +19,9 @@ MaterialYou is vencord customization plugin to customize your ui
   - git clone https://github.com/Vendicated/Vencord.git
   - cd Vencord
   - Create userplugins directory inside of Vencord/src
-  - Put plugin into Vencord/scr/userplugins/MaterialYou
+  - git clone https://github.com/newqiyton/MaterialYou.git into Vencord/scr/userplugins/MaterialYou
   - Compile code:
-   - pnpm build
-   - and inject code:
-   - pnpm inject
+    - pnpm build
+    - and inject code:
+    - pnpm inject
   - Restart Vencord and everything is done
